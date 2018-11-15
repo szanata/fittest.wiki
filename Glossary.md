@@ -1,4 +1,10 @@
-- *Hook*: A function called at a specific time relative to a test step
-- *Step*: A atomic operation inside a test, a test can have any number of steps
-- *Test suite*: The set of tests
-- *Test*: A single integration test
+- **Block**: A function that can either be execute before all the tests (*before*), or after all them (*after*)
+- **Hook**: A function called at a specific time relative to a test step
+- **Hook: after**: A function that will be executed within a test after all of its steps
+- **Hook: afterEach**: A function that will be executed within a test after each of its steps
+- **Hook: before**: A function that will be executed within a test before any of its steps
+- **Hook: beforeEach**: A function that will be executed within a test before each of its steps are executed
+- **Hook: undo**: A function bound to step that will be executed together with other undo hooks after all the steps are executed. They execute in the reverse order they were declared. Steps that do not execute don't cause their undo hook to execute.
+- **Step**: A atomic operation inside a test, a test can have any number of steps. The steps execute sequentially and synchronously in the order they are declared. If one step fails, all subsequent steps are not executed.
+- **Test suite**: The set of tests
+- **Test**: A single integration test
