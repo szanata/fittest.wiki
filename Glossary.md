@@ -1,0 +1,4 @@
+- *Hook*: A function called at a specific time relative to a test step
+- *Step*: A atomic operation inside a test, a test can have any number of steps
+- *Test suite*: The set of tests
+- *Test*: A single integration test
